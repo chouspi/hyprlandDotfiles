@@ -1,0 +1,4 @@
+*.log
+.cache/
+.env
+.DS_Store
